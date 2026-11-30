@@ -1,0 +1,22 @@
+
+cff-version: 1.2.0
+message: "Pokud využijete tento vzdělávací materiál, citujte jej prosím následujícím způsobem."
+title: "Advent otevřené vědy"
+authors:
+  - family-names: "Horáková"
+    given-names: "Barbora"
+    affiliation: "University of Hradec Králové"
+type: software
+repository-code: "https://github.com/veverkabarka/advent-open-science"
+url: "https://veverkabarka.github.io/advent-open-science/"
+abstract: "Interaktivní vzdělávací adventní kalendář obsahující 24 šifer a miniher zaměřených na principy otevřené vědy."
+keywords:
+  - Open Science
+  - Open Access
+  - FAIR principles
+  - Research Data Management
+  - Open Educational Resources
+  - Gamification
+  - Advent Calendar
+  - Czech language
+license: MIT
