@@ -95,7 +95,27 @@ Zdroj: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Albrecht_D%C3
 
 ## 📜 Licence
 
-Licenční podmínky zdrojového kódu, vzdělávacího obsahu a obrazových materiálů budou specifikovány v samostatných licenčních souborech.
+## 📜 Licence | Licenses
+
+Copyright © 2026 Barbora Horáková
+
+### Zdrojový kód / Source code
+
+Zdrojový kód a technické řešení kalendáře jsou dostupné pod licencí [MIT](LICENSE).
+
+The source code and technical implementation are licensed under the MIT License.
+
+### Vzdělávací obsah / Educational content
+
+Autorský vzdělávací obsah, včetně zadání šifer, nápověd, vysvětlení a vzdělávací dokumentace, je dostupný pod licencí [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), v rozsahu práv autorky.
+
+Original educational content is licensed under CC BY 4.0 to the extent of the author's rights.
+
+### Obrazové materiály / Visual materials
+
+Obrazové materiály se řídí vlastním právním statusem a případnými individuálními licenčními podmínkami. Nevztahuje se na ně automaticky licence MIT ani CC BY 4.0.
+
+Visual materials are subject to their respective rights status and licensing conditions.
 
 ## 💬 Zpětná vazba
 
