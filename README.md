@@ -117,6 +117,8 @@ Obrazové materiály se řídí vlastním právním statusem a případnými ind
 
 Visual materials are subject to their respective rights status and licensing conditions.
 
+Podrobné informace o původu a právním statusu obrazových materiálů jsou uvedeny v souboru [CREDITS.md](CREDITS.md).
+
 ## 💬 Zpětná vazba
 
 Připomínky, návrhy na zlepšení a upozornění na chyby jsou vítány prostřednictvím sekce [Issues](https://github.com/veverkabarka/advent-open-science/issues).
