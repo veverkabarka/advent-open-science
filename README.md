@@ -119,6 +119,14 @@ Visual materials are subject to their respective rights status and licensing con
 
 Podrobné informace o původu a právním statusu obrazových materiálů jsou uvedeny v souboru [CREDITS.md](CREDITS.md).
 
+## Statistiky návštěvnosti a soukromí
+
+Pro získávání souhrnných statistik návštěvnosti využívá kalendář službu [Cloudflare Web Analytics](https://www.cloudflare.com/web-analytics/), která nepoužívá sledovací cookies.
+
+Statistiky slouží k vyhodnocení zájmu o tento vzdělávací materiál.
+
+Postup při řešení šifer je ukládán lokálně v prohlížeči uživatele a není součástí analytických dat.
+
 ## 💬 Zpětná vazba
 
 Připomínky, návrhy na zlepšení a upozornění na chyby jsou vítány prostřednictvím sekce [Issues](https://github.com/veverkabarka/advent-open-science/issues).
